@@ -69,8 +69,8 @@ Below 760 px the branch tree becomes a drawer and the selected commit moves unde
 orca plugin test .
 orca plugin validate . && orca plugin check .
 orca plugin dev load .        # prints the --approve fingerprint
-orca plugin dev request local.orca-git-log git.commits --data '{"limit":5}'
-orca plugin shot local.orca-git-log --width 1280
+orca plugin dev request local.git-log git.commits --data '{"limit":5}'
+orca plugin shot local.git-log --width 1280
 ```
 
 ## License
