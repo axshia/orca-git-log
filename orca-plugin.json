@@ -1,0 +1,84 @@
+{
+  "manifestVersion": 2,
+  "id": "orca-git-log",
+  "name": "Git Log",
+  "version": "0.3.0",
+  "description": "A JetBrains-style Git log: commit graph, branch tree, filters, changed files and diffs.",
+  "license": "MIT",
+  "homepage": "https://github.com/axshia/orca-git-log",
+  "repository": "https://github.com/axshia/orca-git-log",
+  "engines": {
+    "orca": ">=1.4.291"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "events": [
+      {
+        "on": "workspace.changed"
+      }
+    ],
+    "panels": [
+      {
+        "id": "git-log",
+        "title": "Git Log",
+        "icon": "branch",
+        "entry": "src/view.html",
+        "ui": "html",
+        "whenHidden": "keep"
+      }
+    ],
+    "customEditors": [
+      {
+        "id": "git-log-editor",
+        "title": "Git Log",
+        "extensions": [
+          ".gitlog"
+        ],
+        "entry": "src/view.html",
+        "frame": "isolated"
+      }
+    ],
+    "newFiles": [
+      {
+        "id": "git-log",
+        "title": "Git Log",
+        "extension": ".gitlog"
+      }
+    ],
+    "settings": [
+      {
+        "key": "language",
+        "title": "表示言語 / Language",
+        "description": "Git Log UI の表示言語を選択します (Choose the display language for Git Log).",
+        "type": "string",
+        "default": "ja",
+        "enum": [
+          "ja",
+          "en",
+          "auto"
+        ],
+        "enumLabels": [
+          "日本語",
+          "English",
+          "自動 (Orca の言語に追従 / Follow Orca)"
+        ]
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "workspace:write"
+    },
+    {
+      "kind": "storage:own"
+    },
+    {
+      "kind": "settings:own"
+    }
+  ]
+}

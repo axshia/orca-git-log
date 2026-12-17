@@ -1,0 +1,53 @@
+// Line icons (16x16, stroke) shared by the Orca view and the pop-out merge window.
+export const ICONS: Record<string, string> = {
+  search: '<circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/>',
+  branch: '<circle cx="4.5" cy="3.5" r="1.6"/><circle cx="4.5" cy="12.5" r="1.6"/><circle cx="11.5" cy="5" r="1.6"/><path d="M4.5 5.1v5.8M11.5 6.6c0 3-7 2.2-7 4.3"/>',
+  tag: '<path d="M2.5 2.5h5.2l5.8 5.8-5.2 5.2-5.8-5.8z"/><circle cx="5.5" cy="5.5" r="1"/>',
+  remote: '<path d="M4.5 12.5h7.2a2.8 2.8 0 0 0 .3-5.6A4 4 0 0 0 4.3 6 3.3 3.3 0 0 0 4.5 12.5z"/>',
+  head: '<circle cx="8" cy="8" r="2.6"/><path d="M8 1.5v3.9M8 10.6v3.9"/>',
+  chevron: '<path d="M4 6l4 4 4-4"/>',
+  chevronRight: '<path d="M6 4l4 4-4 4"/>',
+  sidebar: '<rect x="2" y="2.5" width="12" height="11" rx="1.5"/><path d="M6 2.5v11"/>',
+  refresh: '<path d="M13 8a5 5 0 1 1-1.5-3.6"/><path d="M13 2.5v3h-3"/>',
+  jump: '<circle cx="8" cy="8" r="2.4"/><path d="M8 1.5v2.5M8 12v2.5M1.5 8H4M12 8h2.5"/>',
+  sort: '<path d="M5 2.5v11M2.5 11 5 13.5 7.5 11M11 13.5v-11M8.5 5 11 2.5 13.5 5"/>',
+  reset: '<path d="M3 3l10 10M13 3 3 13"/>',
+  close: '<path d="M4 4l8 8M12 4l-8 8"/>',
+  tree: '<path d="M3 3h4M5 3v9h4M5 7.5h4"/><rect x="9" y="5.5" width="4" height="4" rx=".8"/><rect x="9" y="10" width="4" height="4" rx=".8"/>',
+  list: '<path d="M2.5 4h11M2.5 8h11M2.5 12h11"/>',
+  open: '<path d="M9 2.5h4.5V7M13.5 2.5 7.5 8.5M12 9.5v3a1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3"/>',
+  copy: '<rect x="5.5" y="5.5" width="8" height="8" rx="1.2"/><path d="M10.5 5.5V3.5a1 1 0 0 0-1-1H3.5a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2"/>',
+  folder: '<path d="M2 4.5a1 1 0 0 1 1-1h3l1.5 1.5H13a1 1 0 0 1 1 1V12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>',
+  file: '<path d="M4 1.8h5l3 3v9.4H4z"/><path d="M9 1.8v3h3"/>',
+  collapseDiff: '<path d="M3 6.5h10M3 9.5h10M8 1.5v3M6.5 3 8 4.5 9.5 3M8 14.5v-3M6.5 13 8 11.5 9.5 13"/>',
+  expandDiff: '<path d="M3 8h10M8 1.5v4M6.5 4 8 5.5 9.5 4M8 14.5v-4M6.5 12 8 10.5 9.5 12"/>',
+  navigate: '<path d="M2.5 8h9M8.5 4.5 12 8l-3.5 3.5"/><path d="M14 3v10"/>',
+  all: '<circle cx="4" cy="4" r="1.5"/><circle cx="12" cy="4" r="1.5"/><circle cx="8" cy="12" r="1.5"/><path d="M4 5.5v1.5c0 1.6 4 1.4 4 3.5M12 5.5v1.5c0 1.6-4 1.4-4 3.5"/>',
+  user: '<circle cx="8" cy="5.5" r="2.8"/><path d="M2.8 14c.6-2.8 2.7-4.3 5.2-4.3s4.6 1.5 5.2 4.3"/>',
+  check: '<path d="M3 8.5 6.5 12 13 4.5"/>',
+  fetch: '<path d="M4.5 9.5a3 3 0 0 1-.3-6 4 4 0 0 1 7.6 0 3 3 0 0 1-.3 6"/><path d="M8 7v7M6 12l2 2 2-2"/>',
+  pull: '<path d="M8 2v7.5M5 6.5 8 9.5l3-3"/><path d="M2.5 10.5v2a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-2"/>',
+  push: '<path d="M8 10V2.5M5 5.5 8 2.5l3 3"/><path d="M2.5 10.5v2a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-2"/>',
+  merge: '<circle cx="4.5" cy="3.5" r="1.6"/><circle cx="4.5" cy="12.5" r="1.6"/><circle cx="11.5" cy="12.5" r="1.6"/><path d="M4.5 5.1v5.8M4.5 6c0 3 7 2 7 4.9"/>',
+  rebase: '<circle cx="4.5" cy="12.5" r="1.6"/><circle cx="11.5" cy="3.5" r="1.6"/><path d="M4.5 10.9V7.5c0-2 2-3 5.4-3.6"/><path d="M8 2.6 9.9 3.9 8.6 5.8"/>',
+  cherry: '<circle cx="5" cy="11.5" r="2.3"/><circle cx="11" cy="11" r="2.3"/><path d="M5.5 9.3C6 6 8 3.5 11 2.5M10.7 8.7C10.5 6 10.5 4 11 2.5"/>',
+  revert: '<path d="M3 6h7a3.5 3.5 0 0 1 0 7H6"/><path d="M5.5 3.5 3 6l2.5 2.5"/>',
+  rewind: '<path d="M2.5 8a5.5 5.5 0 1 0 1.6-3.9"/><path d="M2.5 2.5v3h3"/>',
+  trash: '<path d="M3 4.5h10M6.5 4.5V3h3v1.5M4.5 4.5l.6 9h5.8l.6-9"/>',
+  edit: '<path d="M10.5 2.5 13.5 5.5 6 13H3v-3z"/>',
+  plus: '<path d="M8 3v10M3 8h10"/>',
+  warn: '<path d="M8 2 14.5 13.5h-13z"/><path d="M8 6.5v3.2M8 11.6v.1"/>',
+  popout: '<path d="M9.5 2.5h4v4M13.5 2.5 8 8M11.5 9.5v3a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3"/>',
+  up: '<path d="M8 13V3M4 7l4-4 4 4"/>',
+  down: '<path d="M8 3v10M4 9l4 4 4-4"/>',
+  undo: '<path d="M5.5 3.5 2.5 6.5l3 3"/><path d="M2.5 6.5H10a3.5 3.5 0 0 1 0 7H7"/>',
+  redo: '<path d="M10.5 3.5 13.5 6.5l-3 3"/><path d="M13.5 6.5H6a3.5 3.5 0 0 0 0 7h3"/>',
+  conflict: '<circle cx="8" cy="8" r="6"/><path d="M8 4.8v3.6M8 10.8v.1"/>',
+  checkout: '<path d="M2.5 8h8M7.5 4.5 11 8l-3.5 3.5"/><path d="M13.5 2.5v11"/>',
+  globe: '<circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2c1.7 1.7 2.5 3.7 2.5 6S9.7 12.3 8 14M8 2C6.3 3.7 5.5 5.7 5.5 8s.8 4.3 2.5 6"/>'
+}
+
+export function icon(name: string, cls = ''): string {
+  return `<span class="icon ${cls}"><svg viewBox="0 0 16 16" aria-hidden="true">${ICONS[name] ?? ''}</svg></span>`
+}
+

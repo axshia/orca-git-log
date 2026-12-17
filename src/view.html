@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Git Log</title>
+    <link rel="stylesheet" href="./view.css" />
+    <link rel="stylesheet" href="./merge.css" />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header class="toolbar" id="toolbar"></header>
+      <div class="opbanner" id="opbanner" hidden></div>
+      <div class="main" id="main">
+        <aside class="left" id="left">
+          <div class="left-filter">
+            <span class="icon" data-icon="search"></span>
+            <input id="branch-filter" type="text" placeholder="Filter branches..." spellcheck="false" autocomplete="off" />
+          </div>
+          <div class="tree" id="tree" tabindex="0"></div>
+        </aside>
+        <div class="splitter v" id="split-left" title="Drag to resize"></div>
+        <section class="center" id="center">
+          <div class="banner" id="banner" hidden></div>
+          <div class="list" id="list" tabindex="0">
+            <div class="spacer" id="spacer"></div>
+            <div class="rows" id="rows"></div>
+          </div>
+          <div class="list-status" id="list-status"></div>
+        </section>
+        <div class="splitter v" id="split-right" title="Drag to resize"></div>
+        <div class="splitter h" id="split-compact" title="Drag to resize"></div>
+        <section class="right" id="right">
+          <div class="changes" id="changes"></div>
+          <div class="splitter h" id="split-files" title="Drag to resize"></div>
+          <div class="diff" id="diff"></div>
+          <div class="splitter h" id="split-details" title="Drag to resize"></div>
+          <div class="details" id="details"></div>
+        </section>
+        <div class="drawer-backdrop" id="drawer-backdrop"></div>
+      </div>
+      <div class="popover" id="popover" hidden></div>
+      <div class="tooltip" id="tooltip" hidden></div>
+      <div class="toast" id="toast" hidden></div>
+    </div>
+    <script type="module" src="./view.ts"></script>
+  </body>
+</html>
